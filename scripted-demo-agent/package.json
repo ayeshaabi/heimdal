@@ -1,0 +1,1 @@
+{ "name": "agentshield-demo-agent", "type": "module", "scripts": { "start": "node agent.js" } }
